@@ -10,8 +10,8 @@ package app.morphe.patches.protonvpn.upsell
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.mutableClassDefBy
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.resource.ResourceType
 import app.morphe.patcher.resource.resourceId
 import app.morphe.patches.protonvpn.shared.PROTON_VPN
@@ -33,7 +33,7 @@ private val KILL_ON_CREATE = """
 """.trimIndent()
 
 @Suppress("unused")
-val hideUpgradePromotionsPatch = bytecodePatch(
+val hideUpgradePromotionsPatch = patch(
     name = "Hide Upgrade Promotions",
     description = "Kills the upgrade dialog, plan congrats screen, and promo offer activity on launch, and hides Plus-locked settings rows.",
 ) {

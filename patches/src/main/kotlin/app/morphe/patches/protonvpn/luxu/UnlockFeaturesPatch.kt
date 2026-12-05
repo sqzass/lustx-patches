@@ -6,7 +6,7 @@
 package app.morphe.patches.protonvpn.luxu
 
 import app.morphe.patcher.patch.booleanOption
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patches.protonvpn.connectionpreferences.unlockConnectionPreferences
 import app.morphe.patches.protonvpn.customdns.unlockCustomDns
 import app.morphe.patches.protonvpn.excluded.filterExcludedLocations
@@ -19,7 +19,7 @@ import app.morphe.patches.protonvpn.shared.anchors.resourceFieldsPatch
 import app.morphe.patches.protonvpn.splittunneling.unlockSplitTunneling
 
 @Suppress("unused")
-val unlockFeaturesPatch = bytecodePatch(
+val unlockFeaturesPatch = patch(
     name = "Lustx Unlocks",
     description = "Unlocks premium features on free plans. Each feature can be toggled individually.",
 ) {

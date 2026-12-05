@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 # Private key that signs the patches file
 morphe-signing.key
 
@@ -26,7 +25,6 @@ output-metadata.json
 
 # Cline
 .clinerules
-handoff.md
 
 # IntelliJ
 *.iml
@@ -58,7 +56,7 @@ tools/jadx/
 
 # morphe folders, git cloned repos.
 .references
-=======
+
 ### Java template
 # Compiled class file
 *.class
@@ -206,4 +204,6 @@ patches/bin
 
 # Assisting in these sloppy patches
 .clinerules
->>>>>>> Stashed changes
+
+# better than cli
+chore.sh

@@ -12,7 +12,7 @@ import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.resource.ResourceType
 import app.morphe.patcher.resource.resourceId
 import app.morphe.patches.protonvpn.shared.PROTON_VPN
@@ -40,7 +40,7 @@ import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 
 @Suppress("unused")
-val showFreeServerLocationsPatch = bytecodePatch(
+val showFreeServerLocationsPatch = patch(
     name = "Show Free Server Locations",
     description = "Shows free server locations in the Countries list and Search, and connects to them " +
         "on free plans. Paid servers stay hidden and locked.",
