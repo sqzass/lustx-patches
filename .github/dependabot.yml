@@ -13,6 +13,9 @@ updates:
     target-branch: dev
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: semantic-release
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: gradle
     labels: []
@@ -20,13 +23,3 @@ updates:
     target-branch: dev
     schedule:
       interval: weekly
-      
-  - package-ecosystem: npm
-    labels: []
-    directory: /
-    target-branch: dev
-    schedule:
-      interval: weekly
-    ignore:
-      - dependency-name: semantic-release
-        update-types: ["version-update:semver-major"]
