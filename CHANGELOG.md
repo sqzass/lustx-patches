@@ -1,3 +1,7 @@
+## [1.33.1](https://github.com/sqzass/lustx-patches/compare/v1.33.0...v1.33.1) (2026-12-06)
+
+* **Needs bump:** bump morphe-patcher to 2.8.2 ([f0d5d5d](https://github.com/sqzass/lustx-patches/commit/f0d5d5d03ea7bb7352e631b3abb45815fd324d36))
+
 ## [1.33.0](https://github.com/sqzass/lustx-patches/compare/v1.32.1...v1.33.0) (2026-12-05)
 
 ### ✨ New Features
