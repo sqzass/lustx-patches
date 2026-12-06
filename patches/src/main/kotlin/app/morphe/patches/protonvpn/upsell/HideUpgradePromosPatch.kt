@@ -8,7 +8,7 @@
 
 package app.morphe.patches.protonvpn.upsell
 
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
@@ -53,7 +53,7 @@ val hideUpgradePromotionsPatch = patch(
                 "ProtonVPN: $classType->onCreate(Landroid/os/Bundle;)V not found (version drift?)",
             )
 
-            onCreate.addInstructionsWithLabels(0, KILL_ON_CREATE)
+            onCreate.addInstructions(0, KILL_ON_CREATE)
             killed++
         }
 
@@ -62,7 +62,7 @@ val hideUpgradePromotionsPatch = patch(
         val plusBadgeId = resourceId(ResourceType.DRAWABLE, "vpn_plus_badge")
 
         settingRowWithIconFingerprint().method.apply {
-            addInstructionsWithLabels(
+            addInstructions(
                 0,
                 """
                     if-eqz p4, :shown
@@ -106,7 +106,7 @@ private fun hideRestrictedSettingsItems() {
         """
     }
     settingsValueItem.method.apply {
-        addInstructionsWithLabels(
+        addInstructions(
             0,
             """
                 $readIsRestricted
