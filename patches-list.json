@@ -1590,6 +1590,38 @@
     },
     {
       "name": "Unlock Premium",
+      "description": "Unlocks Moises Premium + Pro (forces the subscription gates to premium/pro).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "ai.moises",
+          "name": "Moises: The Musician's App",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.143.0",
+              "versionCodes": {
+                "ARM64_V8A": 1912,
+                "ARMEABI_V7A": 1912,
+                "X86_64": 1912,
+                "X86": 1912
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
       "description": "Forces Ninja VPN's premium mode state to PREMIUM at every server/cache write site. only some servers work (defaults to US if it doesn't).",
       "default": true,
       "category": null,
